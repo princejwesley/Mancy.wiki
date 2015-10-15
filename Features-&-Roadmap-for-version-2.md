@@ -11,5 +11,5 @@
 * User defined variables should come first in auto suggestion window.
 
 #### Roadmap
-6 weeks from v1.0.0 release
+3-4 weeks from v1.0.0 release
  
