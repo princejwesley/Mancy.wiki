@@ -12,7 +12,7 @@ v2
 - [ ] Preference window
 
 #### Improvements
-- [ ] User defined variables should come first in auto suggestion window.
+- [X] User defined variables should come first in auto suggestion window.
 - [X] Dark theme with [dark console] (https://github.com/princejwesley/Mancy/issues/10)
 
 #### Roadmap
