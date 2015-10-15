@@ -6,6 +6,7 @@
 * await with auto async wrapper
 * Data visualization support
 * Support to break [long lasting commands](https://github.com/princejwesley/Mancy/issues/9)
+* Preference window
 
 #### Improvements
 * User defined variables should come first in auto suggestion window.
