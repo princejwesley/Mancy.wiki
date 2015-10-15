@@ -16,4 +16,4 @@ v2
 - [X] Dark theme with [dark console] (https://github.com/princejwesley/Mancy/issues/10)
 
 #### Roadmap
-Release date: 9th November, 2015
+Release date: 2th November, 2015
