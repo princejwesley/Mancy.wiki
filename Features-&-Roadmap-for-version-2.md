@@ -1,6 +1,6 @@
 ### Features & Roadmap for version 2
 
-#### Branch
+#### Branch & Milestone
 v2
 
 #### Features
@@ -13,7 +13,7 @@ v2
 
 #### Improvements
 - [ ] User defined variables should come first in auto suggestion window.
+- [ ] Dark theme with [dark console] (https://github.com/princejwesley/Mancy/issues/10)
 
 #### Roadmap
-3-4 weeks from v1.0.0 release
- 
+Release date: 9th November, 2015
