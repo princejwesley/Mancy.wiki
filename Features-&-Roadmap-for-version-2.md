@@ -13,7 +13,7 @@ v2
 
 #### Improvements
 - [ ] User defined variables should come first in auto suggestion window.
-- [ ] Dark theme with [dark console] (https://github.com/princejwesley/Mancy/issues/10)
+- [X] Dark theme with [dark console] (https://github.com/princejwesley/Mancy/issues/10)
 
 #### Roadmap
 Release date: 9th November, 2015
