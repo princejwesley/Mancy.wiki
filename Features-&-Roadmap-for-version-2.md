@@ -18,7 +18,7 @@ v2
 - [X] Dark theme with [dark console] (https://github.com/princejwesley/Mancy/issues/10)
 
 #### Bugs
-- [] All open bugs
+- [ ] All open bugs
 
 #### Roadmap
 Release date: 2th November, 2015
