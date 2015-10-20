@@ -12,7 +12,8 @@ v2
 - [x] Support to break [long lasting commands](https://github.com/princejwesley/Mancy/issues/9)
 - [x] Preference window
 - [x] Promise output display
-- [x] Source file open support for node modules(`:source name`)
+- [x] Source file open support for node modules(`.source name`)
+- [x] No special meaning for `_`.
 
 #### Improvements
 - [X] User defined variables should come first in auto suggestion window.
