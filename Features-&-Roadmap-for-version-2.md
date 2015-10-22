@@ -6,7 +6,6 @@ v2
 #### Features
 - [ ] Download npm modules on demand
 - [x] babel integration
-- [ ] babel features configuration
 - [x] await with auto async wrapper
 - [ ] Data visualization support
 - [x] Support to break [long lasting commands](https://github.com/princejwesley/Mancy/issues/9)
