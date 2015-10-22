@@ -14,6 +14,7 @@ v2
 - [x] Promise output display
 - [x] Source file open support for node modules(`.source name`)
 - [x] No special meaning for `_`.
+- [ ] Syntax highlight as we type.
 
 #### Improvements
 - [X] User defined variables should come first in auto suggestion window.
