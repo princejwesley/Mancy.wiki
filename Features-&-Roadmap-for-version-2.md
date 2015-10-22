@@ -4,7 +4,7 @@
 v2
 
 #### Features
-- [ ] Download npm modules on demand
+- [x] Download npm modules on demand
 - [x] babel integration
 - [x] await with auto async wrapper
 - [ ] Data visualization support
@@ -13,7 +13,7 @@ v2
 - [x] Promise output display
 - [x] Source file open support for node modules(`.source name`)
 - [x] No special meaning for `_`.
-- [ ] Syntax highlight as we type.
+- [x] Syntax highlight as we type.
 
 #### Improvements
 - [X] User defined variables should come first in auto suggestion window.
