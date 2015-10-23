@@ -8,6 +8,7 @@ v2
 - [x] babel integration
 - [x] await with auto async wrapper
 - [ ] Data visualization support
+   - [x] Integer representation (bin, oct, dec and hex)
 - [x] Support to break [long lasting commands](https://github.com/princejwesley/Mancy/issues/9)
 - [x] Preference window
 - [x] Promise output display
