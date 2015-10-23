@@ -9,6 +9,7 @@ v2
 - [x] await with auto async wrapper
 - [ ] Data visualization support
    - [x] Integer representation (bin, oct, dec and hex)
+   - [x] Regular expression live editor
 - [x] Support to break [long lasting commands](https://github.com/princejwesley/Mancy/issues/9)
 - [x] Preference window
 - [x] Promise output display
