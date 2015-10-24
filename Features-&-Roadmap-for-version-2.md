@@ -10,6 +10,7 @@ v2
 - [ ] Data visualization support
    - [x] Integer representation (bin, oct, dec and hex)
    - [x] Regular expression live editor
+   - [ ] Buffer view
 - [x] Support to break [long lasting commands](https://github.com/princejwesley/Mancy/issues/9)
 - [x] Preference window
 - [x] Promise output display
