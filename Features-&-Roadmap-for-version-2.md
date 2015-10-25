@@ -13,7 +13,7 @@ v2
    - [x] Buffer explorer
 - [x] Support to break [long lasting commands](https://github.com/princejwesley/Mancy/issues/9)
 - [x] Preference window
-- [x] Promise output display
+- [x] Promise output tracking
 - [x] Source file open support for node modules(`.source name`)
 - [x] No special meaning for `_`.
 - [x] Syntax highlight as we type.
