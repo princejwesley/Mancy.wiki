@@ -11,7 +11,7 @@ v2
    - [x] Integer representation (bin, oct, dec and hex)
    - [x] Regular expression live editor
    - [x] Buffer explorer
-   - [ ] HTML view
+   - [x] HTML view
 - [x] Support to break [long lasting commands](https://github.com/princejwesley/Mancy/issues/9)
 - [x] Preference window
 - [x] Promise output tracking
