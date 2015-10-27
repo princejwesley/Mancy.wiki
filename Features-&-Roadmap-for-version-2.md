@@ -12,6 +12,7 @@ v2
    - [x] Regular expression live editor
    - [x] Buffer explorer
    - [x] HTML view
+   - [x] CSS color view
 - [x] Support to break [long lasting commands](https://github.com/princejwesley/Mancy/issues/9)
 - [x] Preference window
 - [x] Promise output tracking
