@@ -13,6 +13,8 @@ v2
    - [x] Buffer explorer
    - [x] HTML view
    - [x] CSS color view
+   - [x] base64 detection / convert to utf8 string
+   - [ ] basic chart representation of data(in progress)
 - [x] Support to break [long lasting commands](https://github.com/princejwesley/Mancy/issues/9)
 - [x] Preference window
 - [x] Promise output tracking
@@ -26,6 +28,9 @@ v2
 
 #### Bugs
 - [ ] All open bugs
+
+#### TODO
+- [ ] Highlight features in a wiki page before release
 
 #### Roadmap
 Release date: 2th November, 2015
