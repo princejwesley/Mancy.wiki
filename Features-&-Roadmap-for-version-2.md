@@ -13,7 +13,7 @@ v2
    - [x] Buffer explorer
    - [x] HTML view
    - [x] CSS color view
-   - [x] base64 detection / convert to utf8 string
+   - [x] base64 detection / convert to printable string or image
    - [X] basic chart representation of data
    - [x] image detection / display
    - [ ] download buffers support(in progress)
