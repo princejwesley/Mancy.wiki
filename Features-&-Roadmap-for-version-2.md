@@ -7,7 +7,7 @@ v2
 - [x] Download npm modules on demand
 - [x] babel integration
 - [x] await with auto async wrapper
-- [ ] Data visualization support
+- [x] Data visualization support
    - [x] Integer representation (bin, oct, dec and hex)
    - [x] Regular expression live editor
    - [x] Buffer explorer
@@ -16,7 +16,7 @@ v2
    - [x] base64 detection / convert to printable string or image
    - [X] basic chart representation of data
    - [x] image detection / display
-   - [ ] download buffers support(in progress)
+   - [x] download buffers support
 - [x] Support to break [long lasting commands](https://github.com/princejwesley/Mancy/issues/9)
 - [x] Preference window
 - [x] Promise output tracking
