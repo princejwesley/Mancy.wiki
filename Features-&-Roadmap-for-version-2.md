@@ -29,7 +29,7 @@ v2
 - [X] Dark theme with [dark console] (https://github.com/princejwesley/Mancy/issues/10)
 
 #### Bugs
-- [ ] All open bugs
+- [ ] All open bugs (* in progress)
 
 #### TODO
 - [ ] Highlight features in a wiki page before release
