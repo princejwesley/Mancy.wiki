@@ -35,4 +35,8 @@ v2
 - [ ] Highlight features in a wiki page before release
 
 #### Roadmap
-Release date: 2th November, 2015
+Feature completion : 2th November, 2015
+
+Testing: one week (3-8 November)
+
+Release date: ~~2th November, 2015~~ 9th November, 2015
