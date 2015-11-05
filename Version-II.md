@@ -45,18 +45,22 @@ let value = (async function(){ let result = (await expression); return result; }
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Support to break long lasting commands
 
+- Set timeout in preference window for long lasting command like this:
+```js
+while(true) {}
+```
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Preference window
 
 Use `Preference...` from menu or `gear` icon in status bar to access preference window.
 
-- **Theme** - Toggle theme preference
-- **REPL Mode** - Change node REPL mode
-- **Babel Transform** - Toggle babel transcompilation.
-- **Auto async wrapper** - Toggle on/off the auto async wrapping feature for bare await.
-- **Execution timeout(ms)** - timeout in milliseconds for long lasting commands
-- **Auto complete popup delay(ms)** - trigger delay for auto command completion in milliseconds.
-- **Toggle run mode (⇧ + ↲) / ↲** - toggle support for run command mode
+- **Theme** - Toggle theme preference(default `dark`).
+- **REPL Mode** - Change node REPL mode(default `magic`).
+- **Babel Transform** - Toggle babel transcompilation(default `false`).
+- **Auto async wrapper** - Toggle on/off the auto async wrapping feature for bare await(default `true`).
+- **Execution timeout(ms)** - timeout in milliseconds for long lasting commands(default: `1 minute`). `0` means no timeout set.
+- **Auto complete popup delay(ms)** - trigger delay for auto command completion in milliseconds(default `250ms`).
+- **Toggle run mode (⇧ + ↲) / ↲** - toggle support for run command mode(default `false`).
 - **Auto suggest selection on ↲** - if turned off, auto suggest selection will be ignored on enter.
 
 ![preference-light](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/preference-light.png)
