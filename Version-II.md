@@ -49,7 +49,7 @@ let value = (async function(){ let result = (await expression); return result; }
 ![chart-flip-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-flip.png)
 ![chart-rotate-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-rotate.png)
 ![chart-line-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-line.png)
-![chart-line-spline-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-line-spline.png)
+![chart-line-spline-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-spline.png)
 ![chart-pie-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-pie.png)
 ![chart-area-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-area.png)
 ![chart-area-spline-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-area-spline.png)
