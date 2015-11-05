@@ -69,7 +69,7 @@ Use `Preference...` from menu or `gear` icon in status bar to access preference 
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Promise output tracking
 
-Promise output keeps track of promise state like `pending`, `rejected` or `resolved` and updates the `output` or `reason`(in case of `rejected` state).
+Promise output keeps track of promise state like `pending`, `rejected` or `resolved` and updates the resolved `output` or rejected `reason`.
 
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Source file open support for node modules(`.source name`)
