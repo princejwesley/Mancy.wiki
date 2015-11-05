@@ -11,7 +11,11 @@ Mancy will try to install unavailable npm modules to default user data directory
 
 
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
-&nbsp;babel integration
+&nbsp;Babel support
+
+- babel compilation is turned off by default.
+- To turn on/off, use `babel transform` property from preference window(Use `Preference...` from menu or `gear` icon in status bar)
+
 
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;await with auto async wrapper
