@@ -20,6 +20,16 @@ Mancy will try to install unavailable npm modules to default user data directory
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;await with auto async wrapper
 
+- `async` auto wrapping is enabled by default
+-  Auto wrapping is applicable for the below forms
+   - ```await expression```
+   - ```let value = await expression```
+-  Wrapping process transforms the input to below form 
+```js
+(async function(){ let result = (await expression); return result; }())
+let value = (async function(){ let result = (await expression); return result; }())
+```
+
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Data visualization support
    -  Integer representation (bin, oct, dec and hex)
