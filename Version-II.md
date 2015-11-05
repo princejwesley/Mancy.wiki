@@ -57,5 +57,11 @@ let value = (async function(){ let result = (await expression); return result; }
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;No special meaning for `_`
 
+In node repl's context, `_(underscore)` is a special variable that contains the result of the last expression. In this version, there is no special meaning for `_` and therefore, the below code is valid
+
+
+
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Syntax highlight as we type
+
+Syntax highlight is supported for active prompt area
