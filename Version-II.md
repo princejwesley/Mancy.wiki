@@ -80,3 +80,5 @@ In this version, there is no special meaning for `_` and therefore, the below co
 &nbsp;Syntax highlight as we type
 
 Syntax highlight is supported for active prompt area
+
+![live-highlight](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/live-highlight.png)
