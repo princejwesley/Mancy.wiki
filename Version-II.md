@@ -50,14 +50,14 @@ let value = (async function(){ let result = (await expression); return result; }
 
 Use `Preference...` from menu or `gear` icon in status bar to access preference window.
 
-- Theme - Toggle theme preference
-- REPL Mode - Change node REPL mode
-- Babel Transform - Toggle babel transcompilation.
-- Auto async wrapper - Toggle on/off the auto async wrapping feature for bare await.
-- Execution timeout(ms) - timeout in milliseconds for long lasting commands
-- Auto complete popup delay(ms) - trigger delay for auto command completion in milliseconds.
-- Toggle run mode (⇧ + ↲) / ↲ - toggle support for run command mode
-- Auto suggest selection on ↲ - if turned off, auto suggest selection will be ignored on enter.
+- **Theme** - Toggle theme preference
+- **REPL Mode** - Change node REPL mode
+- **Babel Transform** - Toggle babel transcompilation.
+- **Auto async wrapper** - Toggle on/off the auto async wrapping feature for bare await.
+- **Execution timeout(ms)** - timeout in milliseconds for long lasting commands
+- **Auto complete popup delay(ms)** - trigger delay for auto command completion in milliseconds.
+- **Toggle run mode (⇧ + ↲) / ↲** - toggle support for run command mode
+- **Auto suggest selection on ↲** - if turned off, auto suggest selection will be ignored on enter.
 
 ![preference-light](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/preference-light.png)
 ![preference-dark](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/preference-dark.png)
