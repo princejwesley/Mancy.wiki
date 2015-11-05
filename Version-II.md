@@ -78,8 +78,7 @@ Promise output keeps track of promise state like `pending`, `rejected` or `resol
 - native modules will be marked and displayed as 'native' module.
 - source resolving feature is available in exceptions(stack trace) too.
 
-
-
+![source track](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/source-track.png)
 
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;No special meaning for `_`
