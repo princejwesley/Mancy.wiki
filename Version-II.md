@@ -37,6 +37,7 @@ let value = (async function(){ let result = (await expression); return result; }
    -  Regular expression live editor
 ![regex-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/regex-viz.png)
    -  Buffer explorer
+![buffer-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/buffer-viz.png)
    -  HTML view
    -  CSS color view
    -  base64 detection
