@@ -41,7 +41,9 @@ let value = (async function(){ let result = (await expression); return result; }
    -  HTML view
 ![html-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/html-viz.png)
    -  CSS color view
+![color-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/color-viz.png)
    -  base64 detection
+![base64-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/base64-viz.png)
    -  Basic chart representation of data
    -  Image detection / display
    -  Download buffers support
