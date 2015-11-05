@@ -44,7 +44,16 @@ let value = (async function(){ let result = (await expression); return result; }
 ![color-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/color-viz.png)
    -  base64 detection
 ![base64-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/base64-viz.png)
-   -  Basic chart representation of data
+   -  Basic chart(c3) representation of data
+![chart-bar-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-bar-viz.png)
+![chart-flip-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-flip-viz.png)
+![chart-rotate-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-rotate-viz.png)
+![chart-line-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-line-viz.png)
+![chart-line-spline-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-line-spline-viz.png)
+![chart-pie-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-pie-viz.png)
+![chart-area-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-area-viz.png)
+![chart-area-spline-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/chart-area-spline-viz.png)
+
    -  Image detection / display
    -  Download buffers support
 
