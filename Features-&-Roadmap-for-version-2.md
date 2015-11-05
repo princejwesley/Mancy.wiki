@@ -14,7 +14,7 @@ v2
    - [x] HTML view
    - [x] CSS color view
    - [x] base64 detection / convert to printable string or image
-   - [X] basic chart representation of data
+   - [x] basic chart representation of data
    - [x] image detection / display
    - [x] download buffers support
 - [x] Support to break [long lasting commands](https://github.com/princejwesley/Mancy/issues/9)
