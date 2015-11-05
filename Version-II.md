@@ -1,4 +1,4 @@
-### Features of Version 2
+### Feature Highlights
 
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Download npm modules on demand
