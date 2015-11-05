@@ -35,6 +35,7 @@ let value = (async function(){ let result = (await expression); return result; }
    -  Integer representation (bin/oct/dec/hex + signed/unsigned)
 ![integer-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/integer-viz.png)
    -  Regular expression live editor
+![regex-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/regex-viz.png)
    -  Buffer explorer
    -  HTML view
    -  CSS color view
