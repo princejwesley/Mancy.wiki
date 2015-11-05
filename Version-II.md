@@ -49,6 +49,9 @@ let value = (async function(){ let result = (await expression); return result; }
 ```js
 while(true) {}
 ```
+![timeout-in-progress](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/timeout-in-progress.png)
+![timeout](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/timeout.png)
+
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Preference window
 
