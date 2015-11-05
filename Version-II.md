@@ -39,6 +39,7 @@ let value = (async function(){ let result = (await expression); return result; }
    -  Buffer explorer
 ![buffer-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/buffer-viz.png)
    -  HTML view
+![html-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/html-viz.png)
    -  CSS color view
    -  base64 detection
    -  Basic chart representation of data
