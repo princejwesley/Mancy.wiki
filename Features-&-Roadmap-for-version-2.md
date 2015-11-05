@@ -25,14 +25,14 @@ v2
 - [x] Syntax highlight as we type.
 
 #### Improvements
-- [X] User defined variables should come first in auto suggestion window.
-- [X] Dark theme with [dark console] (https://github.com/princejwesley/Mancy/issues/10)
+- [x] User defined variables should come first in auto suggestion window.
+- [x] Dark theme with [dark console] (https://github.com/princejwesley/Mancy/issues/10)
 
 #### Bugs
-- [ ] All open bugs (* in progress)
+- [x] All open bugs (fixable - not depending on node/electron release)
 
 #### TODO
-- [ ] Highlight features in a wiki page before release
+- [x] Highlight features in a wiki page before release
 
 #### Roadmap
 Feature completion : 2th November, 2015
