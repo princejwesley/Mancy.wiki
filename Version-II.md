@@ -3,7 +3,7 @@
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Download npm modules on demand
 
-Mancy will try to install unavailable npm modules to default user data directory.
+Mancy will try to install unavailable(in module path) npm modules to default user data directory.
 
 - Windows : `C:\Users\%USERNAME%\AppData\Local\mancy\User Data\node_modules`
 - Mac OS X: `~/Library/Application Support/mancy/node_modules`
