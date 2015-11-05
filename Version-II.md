@@ -32,7 +32,8 @@ let value = (async function(){ let result = (await expression); return result; }
 
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Data visualization support
-   -  Integer representation (bin, oct, dec and hex)
+   -  Integer representation (bin/oct/dec/hex + signed/unsigned)
+![integer-viz](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/integer-viz.png)
    -  Regular expression live editor
    -  Buffer explorer
    -  HTML view
