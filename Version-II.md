@@ -17,6 +17,7 @@ Mancy will try to install unavailable(in module path) npm modules to default use
 - babel compilation is turned off by default.
 - To turn on/off, use `babel transform` property from preference window(Use `Preference...` from menu or `gear` icon in status bar)
 
+![babel](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/babel.png)
 
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;await with auto async wrapper
