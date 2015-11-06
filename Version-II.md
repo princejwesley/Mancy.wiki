@@ -1,5 +1,6 @@
-### Feature Improvements
+### Features & Enhancements
 
+#### Features
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Download npm modules on demand
 
@@ -89,6 +90,9 @@ Use `Preference...` from menu or `gear` icon in status bar to access preference 
 
 Promise output keeps track of promise state like `pending`, `rejected` or `resolved` and updates the resolved `output` or rejected `reason`.
 
+![promise-pending](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/promise-pending.png)
+![promise-resolved](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/promise-resolved.png)
+
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Source file open support for node modules(`.source name`)
 
@@ -112,3 +116,11 @@ In this version, there is no special meaning for `_` and therefore, the below co
 Syntax highlight is supported for active prompt area
 
 ![live-highlight](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/live-highlight.png)
+
+#### Enhancements
+
+- Better output display (constructor name, function arguments, prototype etc...).
+![live-highlight](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/object-output.png)
+
+- Console duplicate messages handled with counter.
+![console-dups](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/console-dups.png)
