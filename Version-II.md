@@ -15,7 +15,7 @@ Mancy will try to install unavailable(in module path) npm modules to default use
 &nbsp;Babel support
 
 - babel compilation is turned off by default.
-- To turn on/off, use `babel transform` property from preference window(Use `Preference...` from menu or `gear` icon in status bar)
+- To turn on/off, use `babel transform` property from preference window(Use `Preference…` from menu or `gear` icon in status bar)
 
 ![babel](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/babel.png)
 
@@ -72,7 +72,7 @@ while(true) {}
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp;Preference window
 
-Use `Preference...` from menu or `gear` icon in status bar to access preference window.
+Use `Preference…` from menu or `gear` icon in status bar to access preference window.
 
 - **Theme** - Toggle theme preference(default `dark`).
 - **REPL Mode** - Change node REPL mode(default `magic`).
@@ -125,3 +125,5 @@ Syntax highlight is supported for active prompt area
 
 - Console duplicate messages handled with counter.
 ![console-dups](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/console-dups.png)
+
+- few minor enhancements and bug fixes…
