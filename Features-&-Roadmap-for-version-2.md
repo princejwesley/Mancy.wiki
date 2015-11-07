@@ -37,6 +37,6 @@ v2
 #### Roadmap
 Feature completion : 2th November, 2015
 
-Testing: one week (3-8 November)
+Testing: one week (3-6 November)
 
-Release date: ~~2th November, 2015~~ 9th November, 2015
+Release date: ~~2th November, 2015~~ 6th November, 2015
