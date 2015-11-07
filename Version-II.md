@@ -79,6 +79,7 @@ Use `Preference…` from menu or `gear` icon in status bar to access preference 
 - **Babel Transform** - Toggle babel transcompilation(default `false`).
 - **Auto async wrapper** - Toggle on/off the auto async wrapping feature for bare await(default `true`).
 - **Execution timeout(ms)** - timeout in milliseconds for long lasting commands(default: `1 minute`). `0` means no timeout set.
+- **Disable automatic auto complete** - Disable automatic auto complete(default `false`). Use <kbd>Ctrl</kbd> + <kbd>space</kbd> or <kbd>tab</kbd>
 - **Auto complete popup delay(ms)** - trigger delay for auto command completion in milliseconds(default `250ms`).
 - **Toggle run mode (⇧ + ↲) / ↲** - toggle support for run command mode(default `false`).
 - **Auto suggest selection on ↲** - if turned off, auto suggest selection will be ignored on enter.
