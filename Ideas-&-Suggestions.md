@@ -14,7 +14,7 @@
   - Interface to install and uninstall
   - look up installed modules
 - custom stylesheet/themes [#43](https://github.com/princejwesley/Mancy/issues/43)
-- `check for update...` support [#44](https://github.com/princejwesley/Mancy/issues/44)
+- `check for update...` support [#42](https://github.com/princejwesley/Mancy/issues/42)
 - Active prompt
   - Auto brackets
   - Auto quotes
