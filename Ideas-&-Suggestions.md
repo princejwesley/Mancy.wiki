@@ -14,5 +14,7 @@
 - Active prompt
   - Auto brackets
   - Auto quotes
-
+- History/Session
+  - Support for recalling old command execution [#37](https://github.com/princejwesley/Mancy/issues/37)
+  - find support <kbd>ctrl</kbd>+<kbd>r</kbd>
  
