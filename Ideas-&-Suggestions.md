@@ -2,8 +2,10 @@
 
 ## <img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="28" style="max-width:100%;"> Ideas & Suggestions
 
+- Custom Plugins
+  - pluggability [#34](https://github.com/princejwesley/Mancy/issues/34)
 - Language
-  - Support for languages like coffeescript, clojurescript.
+  - Support for languages like coffeescript, clojurescript [#34](https://github.com/princejwesley/Mancy/issues/34)
 - Auto complete
   - case insensitive (fuzzy auto complete)
   - `tupper` -> `toUpperCase`
