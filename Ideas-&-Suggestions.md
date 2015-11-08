@@ -2,13 +2,13 @@
 
 ## <img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="28" style="max-width:100%;"> Ideas & Suggestions
 
-- Language integration
+- Language
   - Support for languages like coffeescript, clojurescript.
-- Fizzy auto complete support
-  - case insensitive
+- Auto complete
+  - case insensitive (fuzzy auto complete)
   - `tupper` -> `toUpperCase`
 - Font customization
-- Install/uninstall modules support
+- NPM modules
   - Interface to install and uninstall
   - look up installed modules
 - Active prompt
