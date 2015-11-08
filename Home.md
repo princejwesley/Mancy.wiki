@@ -1,5 +1,15 @@
-Welcome to the Mancy wiki!
+## <img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="28" style="max-width:100%;"> Mancy Wiki
 
-[Features & Roadmap for version-2](https://github.com/princejwesley/Mancy/wiki/Features-&-Roadmap-for-version-2)
+#### <img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"> Version documents
 
-[Version II](https://github.com/princejwesley/Mancy/wiki/Version-II)
+ - [Version I](https://github.com/princejwesley/Mancy/blob/v1.0.0/README.md)
+ - [Version II](https://github.com/princejwesley/Mancy/wiki/Version-II)
+
+
+#### Ideas and suggestions
+[Ideas and suggestions](https://github.com/princejwesley/Mancy/wiki/Ideas-&-Suggestions)
+
+
+#### <img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"> Roadmaps
+
+ - [Version II](https://github.com/princejwesley/Mancy/wiki/Features-&-Roadmap-for-version-2)
