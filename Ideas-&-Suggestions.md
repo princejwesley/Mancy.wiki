@@ -15,9 +15,9 @@
   - look up installed modules
 - custom stylesheet/themes [#43](https://github.com/princejwesley/Mancy/issues/43)
 - [x] `check for update...` support [#44](https://github.com/princejwesley/Mancy/issues/44)
-- Active prompt
-  - Auto brackets
-  - Auto quotes
+- [x] Active prompt
+  - [x] Auto brackets
+  - [x] Auto quotes
 - History/Session
   - Support for recalling old command execution [#37](https://github.com/princejwesley/Mancy/issues/37)
   - find support <kbd>ctrl</kbd>+<kbd>r</kbd>
