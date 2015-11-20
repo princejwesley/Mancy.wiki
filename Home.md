@@ -14,3 +14,6 @@
 
  - [Version II](https://github.com/princejwesley/Mancy/wiki/Features-&-Roadmap-for-version-2)
  - Version III
+
+
+#### <img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"> [Release Notes](https://github.com/princejwesley/Mancy/blob/master/CHANGELOG.md)
