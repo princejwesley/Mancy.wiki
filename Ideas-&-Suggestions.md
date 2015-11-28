@@ -23,3 +23,4 @@
   - find support <kbd>ctrl</kbd>+<kbd>r</kbd>
  
 - Decouple Node repl dependency
+- babel 6 upgrade
