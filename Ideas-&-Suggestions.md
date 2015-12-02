@@ -25,3 +25,4 @@
 - Decouple Node repl dependency
 - babel 6 upgrade
 - Support remote/external node.js [#65](https://github.com/princejwesley/Mancy/issues/65)
+- Grid view [#69](https://github.com/princejwesley/Mancy/issues/69)
