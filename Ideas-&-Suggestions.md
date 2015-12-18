@@ -23,7 +23,7 @@
   - find support <kbd>ctrl</kbd>+<kbd>r</kbd>
  
 - Decouple Node repl dependency
-- babel 6 upgrade
+- [x] ~~babel 6 upgrade~~
 - Support remote/external node.js [#65](https://github.com/princejwesley/Mancy/issues/65)
 - [x] ~~Grid view [#69](https://github.com/princejwesley/Mancy/issues/69)~~
 - typescript 1.8 upgrade
