@@ -4,6 +4,8 @@
 
 - Custom Plugins
   - Pluggable [#34](https://github.com/princejwesley/Mancy/issues/34)
+- Language Integration
+  - clojurescript & purescript support
 - Auto complete
   - case insensitive (fuzzy auto complete)
   - `tupper` -> `toUpperCase`
