@@ -4,7 +4,7 @@
 
  - [Version I](https://github.com/princejwesley/Mancy/blob/v1.0.0/README.md)
  - [Version II](https://github.com/princejwesley/Mancy/wiki/Version-II)
-
+    - [2.x.y](https://github.com/princejwesley/Mancy/wiki/Version-II-improvements)
 
 #### Ideas and suggestions
 [Ideas and suggestions](https://github.com/princejwesley/Mancy/wiki/Ideas-&-Suggestions)
