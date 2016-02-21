@@ -30,6 +30,22 @@ Global variable watcher is introduced in `2.2.0` version to keep track of variab
 &nbsp; Add npm modules path preferences with navigation support
 ![:paperclip:](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/node-modules-preference.png)
 
+<a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
+&nbsp; Date visualiser support
+![:paperclip:](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/date-visualization.png)
+
+<a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
+&nbsp; Font & zoom preferences
+![:paperclip:](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/font-preference.png)
+![:paperclip:](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/zoom-preference.png)
+
+<a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
+&nbsp; Transpiled view support for Babel, CoffeeScript, TypeScript and LiveScript
+![:paperclip:](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/transpiled-view.png)
+
+<a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
+&nbsp; Prompt before quit preference
+![:paperclip:](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/warn-quit.png)
 
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp; ### Some features & enhancements
@@ -39,19 +55,15 @@ Global variable watcher is introduced in `2.2.0` version to keep track of variab
    - LiveScript
 -  Preserve last window resize info to use for next launch
 -  `check for update…` menu item
-- Font & zoom preferences
-- Date visualiser support
-- Transpiled view support for Babel, CoffeeScript, TypeScript and LiveScript
 - notebook mode(experimental)
 - load scripts support
-- Prompt before quit preference
 - `load file..` & `save command as..` menu
 - Add node REPL builtins in context
 - Shortcut for previous commands <kbd>ctrl</kbd> + <kbd>shift</kbd>+ <kbd>0</kbd>..<kbd>9</kbd>
-- node REPL is used only for load files and auto completion
+- node's REPL is used only for load files and auto completion
 - Add polyfills to REPL context
 - Add start up script preference.
 - Download from npm support
-    - `npm install -g mancy`
+    [x] `npm install -g mancy`
 
 
