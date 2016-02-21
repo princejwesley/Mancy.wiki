@@ -64,6 +64,6 @@ Global variable watcher is introduced in `2.2.0` version to keep track of variab
 - Add polyfills to REPL context
 - Add start up script preference.
 - Download from npm support
-    [x] `npm install -g mancy`
+    - [x] `npm install -g mancy`
 
 
