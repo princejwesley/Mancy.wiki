@@ -36,8 +36,9 @@ Global variable watcher is introduced in `2.2.0` version to keep track of variab
 
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp; Font & zoom preferences
-![:paperclip:](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/font-preference.png)
-![:paperclip:](https://raw.githubusercontent.com/princejwesley/Mancy/master/images/zoom-preference.png)
+
+<img src="https://raw.githubusercontent.com/princejwesley/Mancy/master/images/zoom-preference.png" style="max-height:500px;" height="500" alt="zoom preference">
+<img src="https://raw.githubusercontent.com/princejwesley/Mancy/master/images/font-preference.png" style="max-height:500px;" height="500" alt="font preference">
 
 <a href="/princejwesley/Mancy/blob/master/icons/mancy.png" target="_blank"><img src="/princejwesley/Mancy/raw/master/icons/mancy.png" width="20" style="max-width:100%;"></a>
 &nbsp; Transpiled view support for Babel, CoffeeScript, TypeScript and LiveScript
